@@ -1,0 +1,14 @@
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\bin\Debug\net10.0\Lista01-Aritmeticos.exe
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\bin\Debug\net10.0\Lista01-Aritmeticos.deps.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\bin\Debug\net10.0\Lista01-Aritmeticos.runtimeconfig.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\bin\Debug\net10.0\Lista01-Aritmeticos.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\bin\Debug\net10.0\Lista01-Aritmeticos.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.AssemblyInfoInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.AssemblyInfo.cs
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.csproj.CoreCompileInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\refint\Lista01-Aritmeticos.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\Lista01-Aritmeticos.genruntimeconfig.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista01-Aritmeticos\Lista01-Aritmeticos\obj\Debug\net10.0\ref\Lista01-Aritmeticos.dll
