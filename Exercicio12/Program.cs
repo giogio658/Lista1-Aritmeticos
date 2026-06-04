@@ -1,0 +1,15 @@
+﻿Console.Write("Digite o valor do primeiro produto: ");
+double p1 = double.Parse(Console.ReadLine());
+Console.Write("Digite o valor do segundo produto: ");
+double p2 = double.Parse(Console.ReadLine());
+Console.Write("Digite o valor do terceiro produto: ");
+double p3 = double.Parse(Console.ReadLine());
+Console.Write("Digite o valor do quarto produto: ");
+double p4 = double.Parse(Console.ReadLine());
+Console.Write("Digite o valor do quinto produto: ");
+double p5 = double.Parse(Console.ReadLine());
+Console.Write("Digite o valor do pagamento: ");
+double pagamento = double.Parse(Console.ReadLine());
+double total = p1 + p2 + p3 + p4 + p5;
+double troco = pagamento - total;
+Console.WriteLine("O troco é: {0}", troco);
