@@ -1,0 +1,10 @@
+﻿Console.Write("Digite o primeiro valor: ");
+int v1 = int.Parse(Console.ReadLine());
+Console.Write("Digite o segundo valor: ");
+int v2 = int.Parse(Console.ReadLine());
+Console.Write("Digite o terceiro valor: ");
+int v3 = int.Parse(Console.ReadLine());
+Console.Write("Digite o quarto valor: ");
+int v4 = int.Parse(Console.ReadLine());
+int media = (v1 + v2 + v3 + v4) / 4;
+Console.WriteLine("A média aritmética dos quatro valores é: {0}", media);
